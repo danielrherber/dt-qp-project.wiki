@@ -1,10 +1,10 @@
 See commit message for fixes, changes, and new features. Thanks!
 
 Fixes
-- Fixed
+- Fixed typo in README.md
 
 Changes
-- Changed
+- Changed Bryson Ho 166 example to be consistent with dissertation code
 
 Features
-- Added
+- Added Betts Biehn Campbell 1 example
