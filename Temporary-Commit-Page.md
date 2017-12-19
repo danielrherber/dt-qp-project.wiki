@@ -8,3 +8,7 @@ Changes
 
 Features
 - Added Betts Biehn Campbell 1 example
+- Added Bryson Ho 153 example
+- Added Bryson Ho 154 example
+- Added Bryson Ho 156 example
+- Added Hager 1 example
