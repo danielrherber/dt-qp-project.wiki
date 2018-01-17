@@ -8,4 +8,8 @@ Changes
 - Changed
 
 Features
-- Added
+- Added Arbitrary Transfer example
+- Added DT QP 2 example
+- Added DT QP 3 example
+- Added LQR Scalar example
+- Added LQR Inhomogeneous example
