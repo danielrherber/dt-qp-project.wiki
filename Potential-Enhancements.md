@@ -1,0 +1,2 @@
+- interface to different QP solvers
+  - [https://projects.coin-or.org/qpOASES](qpOASES)
