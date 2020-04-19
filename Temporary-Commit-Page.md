@@ -4,7 +4,7 @@ Fixes
 - Fixed 
 
 Changes
-- Changed
+- Changed formatting of some files
 
 Features
-- Added
+- Added some toolbox/version checks and display banner to INSTALL_DTQP.m
