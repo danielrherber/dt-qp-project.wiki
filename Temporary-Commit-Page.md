@@ -4,7 +4,7 @@ Fixes
 - Fixed 
 
 Changes
-- Updated 
+- Changed
 
 Features
 - Added 
