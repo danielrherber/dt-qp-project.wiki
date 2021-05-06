@@ -17,5 +17,6 @@ Proposed internal/external variable naming update
  - Symbolic/nonlinear Lagrange term (symb.Ob -> nonlinear.Lagrange)
  - Symbolic/nonlinear additional equality constraints (symb.ceq -> nonlinear.h)
  - Symbolic/nonlinear additional inequality constraints (symb.c -> nonlinear.g)
+ - Parameter structure (p -> auxdata)
 
 
