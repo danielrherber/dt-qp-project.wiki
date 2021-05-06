@@ -1,5 +1,3 @@
-- interface to different QP solvers
-  - [qpOASES](https://projects.coin-or.org/qpOASES)
 
 
 Proposed internal/external variable naming update
@@ -22,5 +20,3 @@ Proposed internal/external variable naming update
 Project rename:
  - DTQP-NL to indicate the capability to solve nonlinear dynamic optimization problems
  - Only update project files and not GitHub link?
-
-
