@@ -10,8 +10,8 @@ Proposed internal/external variable naming update
  - Number of optimization variables (nx -> nz)
  - Additional linear equality constraints (setup.Y -> setup.H)
  - Additional linear inequality constraints (setup.Z -> setup.G)
- - Parameter matrix in dynamics (setup.G -> ?)
- - Disturbances (setup.d -> setup.v)
+ - Parameter matrix in dynamics (setup.G -> setup.Bp)
+ - Disturbances (setup.d -> setup.v); also potential add setup.Bv
  - Symbolic/nonlinear dynamics (symb.D -> nonlinear.dynamics)
  - Symbolic/nonlinear parameters (symb.paramstr -> ? and symb.param -> ?)
  - Symbolic/nonlinear Lagrange term (symb.Ob -> nonlinear.Lagrange)
