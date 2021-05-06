@@ -8,4 +8,6 @@ Proposed internal/external variable naming update
  - Number of states (ny -> nx)
  - Optimization variables (X -> Z)
  - Number of optimization variables (nx -> nz)
- - Update additional path and boundary inequality and equality constraints
+ - Additional linear equality constraints (setup.Y -> setup.H)
+ - Additional linear inequality constraints (setup.Z -> setup.G)
+ - Parameter matrix in dynamics (setup.G -> ?)
