@@ -2,7 +2,7 @@
   - [qpOASES](https://projects.coin-or.org/qpOASES)
 
 
-- Proposed internal/external variable naming update
+Proposed internal/external variable naming update
  - Objective function (F -> J)
  - States (Y -> X)
  - Number of states (ny -> nx)
