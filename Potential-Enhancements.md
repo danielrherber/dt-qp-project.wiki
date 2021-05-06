@@ -19,4 +19,8 @@ Proposed internal/external variable naming update
  - Symbolic/nonlinear additional inequality constraints (symb.c -> nonlinear.g)
  - Parameter structure (p -> auxdata)
 
+Project rename:
+ - DTQP-NL to indicate the capability to solve nonlinear dynamic optimization problems
+ - Only update project files and not GitHub link?
+
 
