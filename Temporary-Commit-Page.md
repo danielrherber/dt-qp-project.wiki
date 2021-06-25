@@ -1,11 +1,13 @@
 See commit message for fixes, changes, and new features. Thanks!
 
 Fixes
-- Fixed bug in DTQP_initialize.m when parameters are present
+- Fixed 
 
 Changes
-- Changed
+- Updated examples README with ACC2021 description and other minor improvements
+- Updated additional formulation images for linear-quadratic examples
+- Removed old tic command in DTQP_multiphase.m
 
 Features
-- Added nonlin examples OptimalProductionMaintenance.m and SemiconductorLaser.m
+- Added creation, solver, and total time to DTQP_commandWindowTasks.m
 
