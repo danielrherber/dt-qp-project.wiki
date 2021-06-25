@@ -10,8 +10,6 @@ Proposed internal/external variable naming update
  - Additional linear inequality constraints (setup.Z -> setup.G)
  - Parameter matrix in dynamics (setup.G -> setup.Bp)
  - Disturbances (setup.d -> setup.v); also potential add setup.Bv
- - Symbolic/nonlinear structure (symb -> generic)
-
  - Symbolic/nonlinear parameters (symb.paramstr -> ? and symb.param -> ?)
  - Parameter structure (p -> auxdata)
 
