@@ -13,5 +13,6 @@ Features
   - Use opts.dt.nn to set the polynomial order in each interval
   - See the case in BrysonHo166.m for an example
   - NOTE: 'PS-MI' only supports single-phase problems at the moment
+  - NOTE: 'PS-MI' has some issues with parameters
   - Currently, both the controls and states are made continuous between intervals (might make this an option later)
 
