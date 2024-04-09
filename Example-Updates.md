@@ -41,7 +41,7 @@ nonlin examples
 - [x] chemical-reactor
 - [x] container-crane
 - [x] dynamic-soaring
-- [ ] earth-launch
+- [x] earth-launch
 - [ ] free-flying-robot
 - [ ] hager-hou-rao-1
 - [ ] hang-glider
