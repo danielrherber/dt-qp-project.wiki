@@ -1,0 +1,71 @@
+linear-quadratic examples
+- [] anderson-moore-64
+- [] betts-biehn-campbell-1
+- [] bryson-denham
+- [] bryson-ho-109
+- [] bryson-ho-116
+- [] bryson-ho-153
+- [] bryson-ho-154
+- [] bryson-ho-156
+- [] bryson-ho-166
+- [] bryson-ho-248
+- [] cart
+- [] dt-qp-1
+- [] dt-qp-2
+- [] dt-qp-3
+- [] gas-absorber
+- [] greenhouse-climate
+- [] hager-1
+- [] hdae
+- [] jaddu-shimemura
+- [] linear-pendulum
+- [] lqr-inhomogeneous
+- [] lqr-scalar
+- [] lqr-scalar-transfer
+- [] lqr-standard
+- [] minimum-energy-transfer
+- [] multiphase-parameter
+- [] nagurka
+- [] output-tracking
+- [] tavallaei-tousi-1
+- [] turner-chun-juang-1
+
+***
+nonlin examples
+- [ ] alp-rider
+- [ ] batch-fermentor-penicillin
+- [ ] brachistochrone
+- [ ] bryson-ho-59
+- [ ] bryson-ho-63
+- [ ] bryson-ho-64
+- [ ] chemical-reactor
+- [ ] container-crane
+- [ ] dynamic-soaring
+- [ ] earth-launch
+- [ ] free-flying-robot
+- [ ] hager-hou-rao-1
+- [ ] hang-glider
+- [ ] hiv-immunology
+- [ ] hypersensitive
+- [ ] mine-extraction
+- [ ] mountain-car
+- [ ] multiextremal
+- [ ] neuenhofen-kerrigan-x1
+- [ ] neuenhofen-kerrigan-x2
+- [ ] nonlinear-1d
+- [ ] optimal-consumption
+- [ ] optimal-production-maintenance
+- [ ] second-order-singular
+- [ ] semiconductor-laser
+- [ ] simple-co-design-transfer
+- [ ] simple-sasa
+- [ ] simple-suspension
+- [ ] space-shuttle-reentry
+- [ ] time-energy-interceptor
+- [ ] train
+- [ ] transfer-max-radius
+- [ ] transfer-min-fuel
+- [ ] tuberculosis
+- [ ] tumor
+- [ ] two-link-robot
+- [ ] vanderpol
