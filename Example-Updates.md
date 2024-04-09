@@ -32,10 +32,10 @@ linear-quadratic examples
 
 ***
 nonlin examples
-- [ ] alp-rider
-- [ ] batch-fermentor-penicillin
-- [ ] brachistochrone
-- [ ] bryson-ho-59
+- [x] alp-rider
+- [x] batch-fermentor-penicillin
+- [x] brachistochrone
+- [x] bryson-ho-59
 - [ ] bryson-ho-63
 - [ ] bryson-ho-64
 - [ ] chemical-reactor
