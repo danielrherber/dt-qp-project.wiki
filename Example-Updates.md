@@ -39,8 +39,8 @@ nonlin examples
 - [x] bryson-ho-63
 - [x] bryson-ho-64
 - [x] chemical-reactor
-- [ ] container-crane
-- [ ] dynamic-soaring
+- [x] container-crane
+- [x] dynamic-soaring
 - [ ] earth-launch
 - [ ] free-flying-robot
 - [ ] hager-hou-rao-1
