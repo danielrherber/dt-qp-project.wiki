@@ -36,9 +36,9 @@ nonlin examples
 - [x] batch-fermentor-penicillin
 - [x] brachistochrone
 - [x] bryson-ho-59
-- [ ] bryson-ho-63
-- [ ] bryson-ho-64
-- [ ] chemical-reactor
+- [x] bryson-ho-63
+- [x] bryson-ho-64
+- [x] chemical-reactor
 - [ ] container-crane
 - [ ] dynamic-soaring
 - [ ] earth-launch
