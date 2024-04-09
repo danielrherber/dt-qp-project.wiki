@@ -1,34 +1,34 @@
 linear-quadratic examples
-- [] anderson-moore-64
-- [] betts-biehn-campbell-1
-- [] bryson-denham
-- [] bryson-ho-109
-- [] bryson-ho-116
-- [] bryson-ho-153
-- [] bryson-ho-154
-- [] bryson-ho-156
-- [] bryson-ho-166
-- [] bryson-ho-248
-- [] cart
-- [] dt-qp-1
-- [] dt-qp-2
-- [] dt-qp-3
-- [] gas-absorber
-- [] greenhouse-climate
-- [] hager-1
-- [] hdae
-- [] jaddu-shimemura
-- [] linear-pendulum
-- [] lqr-inhomogeneous
-- [] lqr-scalar
-- [] lqr-scalar-transfer
-- [] lqr-standard
-- [] minimum-energy-transfer
-- [] multiphase-parameter
-- [] nagurka
-- [] output-tracking
-- [] tavallaei-tousi-1
-- [] turner-chun-juang-1
+- [ ] anderson-moore-64
+- [ ] betts-biehn-campbell-1
+- [ ] bryson-denham
+- [ ] bryson-ho-109
+- [ ] bryson-ho-116
+- [ ] bryson-ho-153
+- [ ] bryson-ho-154
+- [ ] bryson-ho-156
+- [ ] bryson-ho-166
+- [ ] bryson-ho-248
+- [ ] cart
+- [ ] dt-qp-1
+- [ ] dt-qp-2
+- [ ] dt-qp-3
+- [ ] gas-absorber
+- [ ] greenhouse-climate
+- [ ] hager-1
+- [ ] hdae
+- [ ] jaddu-shimemura
+- [ ] linear-pendulum
+- [ ] lqr-inhomogeneous
+- [ ] lqr-scalar
+- [ ] lqr-scalar-transfer
+- [ ] lqr-standard
+- [ ] minimum-energy-transfer
+- [ ] multiphase-parameter
+- [ ] nagurka
+- [ ] output-tracking
+- [ ] tavallaei-tousi-1
+- [ ] turner-chun-juang-1
 
 ***
 nonlin examples
