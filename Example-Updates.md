@@ -42,9 +42,9 @@ nonlin examples
 - [x] container-crane
 - [x] dynamic-soaring
 - [x] earth-launch
-- [ ] free-flying-robot
-- [ ] hager-hou-rao-1
-- [ ] hang-glider
+- [x] free-flying-robot
+- [x] hager-hou-rao-1
+- [x] hang-glider
 - [ ] hiv-immunology
 - [ ] hypersensitive
 - [ ] mine-extraction
