@@ -48,7 +48,7 @@ nonlin examples
 - [x] hiv-immunology
 - [x] hypersensitive
 - [x] mine-extraction
-- [ ] mountain-car
+- [x] mountain-car
 - [ ] multiextremal
 - [ ] neuenhofen-kerrigan-x1
 - [ ] neuenhofen-kerrigan-x2
