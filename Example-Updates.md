@@ -45,9 +45,9 @@ nonlin examples
 - [x] free-flying-robot
 - [x] hager-hou-rao-1
 - [x] hang-glider
-- [ ] hiv-immunology
-- [ ] hypersensitive
-- [ ] mine-extraction
+- [x] hiv-immunology
+- [x] hypersensitive
+- [x] mine-extraction
 - [ ] mountain-car
 - [ ] multiextremal
 - [ ] neuenhofen-kerrigan-x1
