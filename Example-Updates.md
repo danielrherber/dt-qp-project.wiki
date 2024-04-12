@@ -52,9 +52,9 @@ nonlin examples
 - [x] multiextremal
 - [x] neuenhofen-kerrigan-x1
 - [x] neuenhofen-kerrigan-x2
-- [ ] nonlinear-1d
-- [ ] optimal-consumption
-- [ ] optimal-production-maintenance
+- [x] nonlinear-1d
+- [x] optimal-consumption
+- [x] optimal-production-maintenance
 - [ ] second-order-singular
 - [ ] semiconductor-laser
 - [ ] simple-co-design-transfer
