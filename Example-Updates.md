@@ -49,9 +49,9 @@ nonlin examples
 - [x] hypersensitive
 - [x] mine-extraction
 - [x] mountain-car
-- [ ] multiextremal
-- [ ] neuenhofen-kerrigan-x1
-- [ ] neuenhofen-kerrigan-x2
+- [x] multiextremal
+- [x] neuenhofen-kerrigan-x1
+- [x] neuenhofen-kerrigan-x2
 - [ ] nonlinear-1d
 - [ ] optimal-consumption
 - [ ] optimal-production-maintenance
