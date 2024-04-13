@@ -55,9 +55,9 @@ nonlin examples
 - [x] nonlinear-1d
 - [x] optimal-consumption
 - [x] optimal-production-maintenance
-- [ ] second-order-singular
-- [ ] semiconductor-laser
-- [ ] simple-co-design-transfer
+- [x] second-order-singular
+- [x] semiconductor-laser
+- [x] simple-co-design-transfer
 - [ ] simple-sasa
 - [ ] simple-suspension
 - [ ] space-shuttle-reentry
