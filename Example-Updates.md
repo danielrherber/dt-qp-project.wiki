@@ -58,9 +58,9 @@ nonlin examples
 - [x] second-order-singular
 - [x] semiconductor-laser
 - [x] simple-co-design-transfer
-- [ ] simple-sasa
-- [ ] simple-suspension
-- [ ] space-shuttle-reentry
+- [x] simple-sasa
+- [x] simple-suspension
+- [x] space-shuttle-reentry
 - [ ] time-energy-interceptor
 - [ ] train
 - [ ] transfer-max-radius
