@@ -4,7 +4,7 @@ linear-quadratic examples
 - [x] bryson-denham
 - [x] bryson-ho-109
 - [x] bryson-ho-116
-- [ ] bryson-ho-153
+- [X] bryson-ho-153
 - [ ] bryson-ho-154
 - [ ] bryson-ho-156
 - [ ] bryson-ho-166
