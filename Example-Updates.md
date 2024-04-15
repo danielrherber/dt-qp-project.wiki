@@ -1,5 +1,5 @@
 linear-quadratic examples
-- [ ] anderson-moore-64
+- [x] anderson-moore-64
 - [ ] betts-biehn-campbell-1
 - [ ] bryson-denham
 - [ ] bryson-ho-109
