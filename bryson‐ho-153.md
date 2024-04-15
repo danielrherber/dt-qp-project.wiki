@@ -8,6 +8,7 @@
 \text{subject to :} \quad & \dot{x} = u \\
 & x(t_{0}) = x_{0}\\
 \end{align*}
+```
 
 ### Reference
 p. 153 of A. E. Bryson Jr. and Y.-C. Ho, *Applied Optimal Control*. Taylor & Francis, 1975, isbn: 9780891162285.
