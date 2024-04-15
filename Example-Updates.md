@@ -7,7 +7,7 @@ linear-quadratic examples
 - [X] bryson-ho-153
 - [x] bryson-ho-154
 - [x] bryson-ho-156
-- [ ] bryson-ho-166
+- [x] bryson-ho-166
 - [ ] bryson-ho-248
 - [ ] cart
 - [ ] dt-qp-1
