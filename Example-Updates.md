@@ -1,9 +1,9 @@
 linear-quadratic examples
 - [x] anderson-moore-64
-- [ ] betts-biehn-campbell-1
-- [ ] bryson-denham
-- [ ] bryson-ho-109
-- [ ] bryson-ho-116
+- [x] betts-biehn-campbell-1
+- [x] bryson-denham
+- [x] bryson-ho-109
+- [x] bryson-ho-116
 - [ ] bryson-ho-153
 - [ ] bryson-ho-154
 - [ ] bryson-ho-156
