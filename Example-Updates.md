@@ -8,9 +8,9 @@ linear-quadratic examples
 - [x] bryson-ho-154
 - [x] bryson-ho-156
 - [x] bryson-ho-166
-- [ ] bryson-ho-248
-- [ ] cart
-- [ ] dt-qp-1
+- [x] bryson-ho-248
+- [x] cart
+- [x] dt-qp-1
 - [ ] dt-qp-2
 - [ ] dt-qp-3
 - [ ] gas-absorber
