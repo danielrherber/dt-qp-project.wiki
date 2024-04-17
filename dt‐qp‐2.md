@@ -1,14 +1,21 @@
-## dt-qp-3
+## gas absorber
 
 ### Formulation
 ```math
 \begin{align*}
-\text{changing :} \quad & u, x \\
-\text{minimize :} \quad & m [x(t_{f})]^{2} + \int_{0}^{t_{f}}r u^{2} \mathrm{d}t \\
-\text{subject to :} \quad & \dot{x} = bu + a_{1}\sin(\omega _{1}t) + a_{2}\sin(\omega_{2}t) \\
-& x(0) = x_{0}\\
+\text{changing :} \quad & \mathbf{u}, \mathbf{x} \\
+\text{minimize :} \quad & \int_{0}^{t_{f}} \left [ \mathbf{x}^{T}\mathbf{I}\mathbf{x}+ \mathbfu}^{T}\mathbf{I}\mathbf{u} \right ] \mathrm{d}t \\
+\text{subject to :} \quad & \dot{\mathbf{x}} = \mathrm{tridiag}_{n}(\begin{bmatrix} 0.538998 & -1.173113 & 0.634115 \end{bmatrix})\mathbf{x} + \dots\\
+& \begin{bmatrix} 0.538998 & 0 & \dots & 0 & 0 \\ 0 & 0 & \dots & 0 &0.634115   \end{bmatrix}^{T} \mathbf{u} \\
+& \mathbf{x}(0) = -0.0307 - \frac{i-1}{n-1}(0.1273 - 0.0307) \quad i = 1, \dots, n \\
+& \mathbf{0} \leq \mathbf{u}
 \end{align*}
 ```
 
+### Reference
+Section 7.4.4 of R. Luus, *Iterative Dynamic Programming*. CRC Press, 2000, isbn: 1584881488
+
+
+
 ### Solution
-A closed-form solution is available for this problem.
+There is currently no exact solution.
