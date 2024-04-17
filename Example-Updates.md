@@ -14,7 +14,7 @@ linear-quadratic examples
 - [x] dt-qp-2
 - [x] dt-qp-3
 - [x] gas-absorber
-- [ ] greenhouse-climate
+- [x] greenhouse-climate
 - [ ] hager-1
 - [ ] hdae
 - [ ] jaddu-shimemura
