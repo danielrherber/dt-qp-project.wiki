@@ -11,9 +11,9 @@ linear-quadratic examples
 - [x] bryson-ho-248
 - [x] cart
 - [x] dt-qp-1
-- [ ] dt-qp-2
-- [ ] dt-qp-3
-- [ ] gas-absorber
+- [x] dt-qp-2
+- [x] dt-qp-3
+- [x] gas-absorber
 - [ ] greenhouse-climate
 - [ ] hager-1
 - [ ] hdae
