@@ -15,9 +15,9 @@ linear-quadratic examples
 - [x] dt-qp-3
 - [x] gas-absorber
 - [x] greenhouse-climate
-- [ ] hager-1
-- [ ] hdae
-- [ ] jaddu-shimemura
+- [x] hager-1
+- [x] hdae
+- [x] jaddu-shimemura
 - [ ] linear-pendulum
 - [ ] lqr-inhomogeneous
 - [ ] lqr-scalar
