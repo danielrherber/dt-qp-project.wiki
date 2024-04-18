@@ -13,7 +13,7 @@ pp. 192-195 of J. T. Betts, *Practical Methods for Optimal Control and Estimatio
 & \dot{x}_{n-1} = \frac{1}{\delta^2}(u_{\pi} - 2x_{n-1} + x_{n-2})\\
 & g_{0}(t) \leq u_{0}(t)\\
 & g_{k}(t) \leq x_{k}(t) \quad k = 1, \dots, n-1 \\
-& g_{n}(t) \leq u_{pi}(t)\\
+& g_{n}(t) \leq u_{\pi}(t)\\
 u_{0}(0) = 0\\
 x_{k}(0) = 0 \quad k = 1,\dots, n-1\\
 u_{\pi}(0) = 0\\
