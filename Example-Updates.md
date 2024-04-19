@@ -18,9 +18,9 @@ linear-quadratic examples
 - [x] hager-1
 - [x] hdae
 - [x] jaddu-shimemura
-- [ ] linear-pendulum
-- [ ] lqr-inhomogeneous
-- [ ] lqr-scalar
+- [x] linear-pendulum
+- [x] lqr-inhomogeneous
+- [x] lqr-scalar
 - [ ] lqr-scalar-transfer
 - [ ] lqr-standard
 - [ ] minimum-energy-transfer
