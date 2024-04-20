@@ -61,10 +61,10 @@ nonlin examples
 - [x] simple-sasa
 - [x] simple-suspension
 - [x] space-shuttle-reentry
-- [ ] time-energy-interceptor
-- [ ] train
-- [ ] transfer-max-radius
-- [ ] transfer-min-fuel
+- [x] time-energy-interceptor
+- [x] train
+- [x] transfer-max-radius
+- [x] transfer-min-fuel
 - [ ] tuberculosis
 - [ ] tumor
 - [ ] two-link-robot
