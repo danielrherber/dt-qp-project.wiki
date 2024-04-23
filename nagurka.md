@@ -11,7 +11,7 @@
 						0 & \cdots & 0 & 0 & 1\\
 						1 & -2 & 3 & \cdots & (-1)^{n+1}n	\\
 						\end{bmatrix} \mathbf{x} + \mathbf{I}_{n}\mathbf{u}\\
-& \mathbf{x}(0) = \begin{bmatrix} 1 & 2 & \cdot & n \end{bmatrix} \\
+& \mathbf{x}(0) = \begin{bmatrix} 1 & 2 & \cdots & n \end{bmatrix} \\
 \end{align*}
 ```
 
