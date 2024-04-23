@@ -2,7 +2,7 @@
 
 ### Formulation
 ```math
-\beging{bmatrix} 0 & 1 & 0 & \cdots & 0 \\
+\beging{bmatrix} 0 & 1 & 0 & \dots & 0 \\
 \end{bmatrix} 
 
 ```
