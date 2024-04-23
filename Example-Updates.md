@@ -21,8 +21,8 @@ linear-quadratic examples
 - [x] linear-pendulum
 - [x] lqr-inhomogeneous
 - [x] lqr-scalar
-- [ ] lqr-scalar-transfer
-- [ ] lqr-standard
+- [x] lqr-scalar-transfer
+- [x] lqr-standard
 - [ ] minimum-energy-transfer
 - [ ] multiphase-parameter
 - [ ] nagurka
