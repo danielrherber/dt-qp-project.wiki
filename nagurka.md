@@ -4,6 +4,7 @@
 ```math
 \begin{align*}
 \text{changing :} \quad & \mathbf{u}, \mathbf{x} \\
+\text{minimize :} \quad & 10 \left [ x_{1}(1) \righ]^{2} \\
 \end{align*}
 ```
 
