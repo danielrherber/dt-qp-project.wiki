@@ -3,10 +3,6 @@
 ### Formulation
 ```math
 \beging{bmatrix} 0 & 1 & 0 & \cdots & 0 \\
-	0 & 0 & 1 & \ddots & \vdots \\
-	\vdots & \ddots & \ddots & \dodts & 0\\
-	0 & \cdots & 0 & 0 & 1\\
-	1 & -2 & 3 & \cdots & (-1)^{n+1}n\\
 \end{bmatrix} 
 
 ```
