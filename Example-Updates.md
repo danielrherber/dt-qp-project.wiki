@@ -23,9 +23,9 @@ linear-quadratic examples
 - [x] lqr-scalar
 - [x] lqr-scalar-transfer
 - [x] lqr-standard
-- [ ] minimum-energy-transfer
+- [x] minimum-energy-transfer
 - [ ] multiphase-parameter
-- [ ] nagurka
+- [x] nagurka
 - [ ] output-tracking
 - [ ] tavallaei-tousi-1
 - [ ] turner-chun-juang-1
