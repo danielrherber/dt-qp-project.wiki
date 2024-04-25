@@ -26,9 +26,9 @@ linear-quadratic examples
 - [x] minimum-energy-transfer
 - [ ] multiphase-parameter
 - [x] nagurka
-- [ ] output-tracking
-- [ ] tavallaei-tousi-1
-- [ ] turner-chun-juang-1
+- [x] output-tracking
+- [x] tavallaei-tousi-1
+- [x] turner-chun-juang-1
 
 ***
 nonlin examples
