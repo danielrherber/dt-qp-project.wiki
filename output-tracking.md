@@ -1,18 +1,17 @@
-## Tavallaei Tousi 1
+## Turner Chun Juang 1
 
 ### Formulation
 ```math
 \begin{align*}
-\text{changing :} \quad & \mathbf{u}, \mathbf{x} \\
-\text{minimize :} \quad & \int_{0}^{t_{f}} \left [ t^{k}\mathbf{x}^{T}\mathbf{Q}\mathbf{x} + \mathbf{u}^{T}\mathbf{R}\mathbf{u} \right ]~\mathrm{d}t \\
-\text{subject to :} \quad & \dot{\mathbf{x}} = \mathbf{A}\mathbf{x} + \mathbf{B}\mathbf{u} \\
-& \mathbf{x}(t_{0}) = \mathbf{x}_{0}\\
+\text{changing :} \quad & u, x \\
+\text{minimize :} \quad & S(x(t_{f} - \eta))^2 + \int_{t_{0}}^{t_{f}} \left [ \frac{1}{\epsilon_{m}^{2}}(x(t)-\eta)^2 + \frac{1}{u_{m}^{2}}u^{2}(t) \right ]~\mathrm{d}t \\
+\text{subject to :} \quad & \dot{x} = -\frac{1}{a}x(t) + u(t) \\
+& x(0) = x_{0}\\
 \end{align*}
 ```
 
 ### Reference
-Based on the numerical example in M. A. Tavallaei and B. Tousi, "Closed Form Solution to an Optimal Control Problem by Orthogonal Polynomial Expansion," American J. of Engineering and Applied Sciences, vol. 1, no. 2, pp. 104-109, 2008. doi: 10.3844/ajeassp.2008.104.109
-
+Example 6.1 of J. D. Turner, H. M. Chun, J. N. Juang, "Closed-Form Solutions for a Class of Optimal Quadratic Tracking Problems", Journal of Optimization Theory and Applications, vol. 47, no. 4, pp. 465-481, Dec. 1985, doi: 10.1007/BF00942192
 
 ### Solution
-A equivalent boundary value problem is available for this problem.
+A closed-form solution is available for this problem at the reference above.
