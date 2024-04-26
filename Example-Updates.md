@@ -67,5 +67,5 @@ nonlin examples
 - [x] transfer-min-fuel
 - [x] tuberculosis
 - [x] tumor
-- [ ] two-link-robot
-- [ ] vanderpol
+- [x] two-link-robot
+- [x] vanderpol
