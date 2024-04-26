@@ -65,7 +65,7 @@ nonlin examples
 - [x] train
 - [x] transfer-max-radius
 - [x] transfer-min-fuel
-- [ ] tuberculosis
-- [ ] tumor
+- [x] tuberculosis
+- [x] tumor
 - [ ] two-link-robot
 - [ ] vanderpol
